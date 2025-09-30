@@ -1,0 +1,16 @@
+<!-- sample rectangle -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <style>
+    .dashes {
+      transition-duration: 0s;
+      transform-origin: center;
+    }
+
+    .stroke-black {
+      stroke: rgba(33, 33, 33, 1);
+    }
+  </style>
+  <circle data-v-338ffcbd="" cx="40" cy="40" r="32" class="dashes stroke-black" fill="none" stroke-dasharray="4 8">
+  </circle>
+
+</svg>

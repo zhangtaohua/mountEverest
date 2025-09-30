@@ -1,11 +1,13 @@
 <template>
   <div class="app_container">
+    <HomeViewer></HomeViewer>
   </div>
 </template>
 
 <script setup lang="ts">
   import { ref, nextTick, provide } from "vue";
   import { useWindowResize } from "@/hooks/useWindowSize";
+  import HomeViewer from "@/views/HomeViewer.vue";
   useWindowResize();
 
   const reloadApp = async () => {
@@ -22,7 +24,8 @@
     height: 100vh;
     margin: 0;
     padding: 0;
-    overflow: scroll;
+    overflow: hidden;
+    cursor: none;
   }
 
   .app_container::-webkit-scrollbar {
