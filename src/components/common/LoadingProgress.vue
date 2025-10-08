@@ -83,7 +83,14 @@
     height: auto;
     font-size: 16rem;
     color: rgba(255, 255, 255, 0.5);
-  }
+    font-family: FK Screamer, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: .8;
+    letter-spacing: .05em;
+    font-size: min(21.875rem, 24.31vw);
+    letter-spacing: .05em !important;
+}
 
   .loading_ibox {
     width: 50%;

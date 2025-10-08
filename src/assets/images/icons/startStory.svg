@@ -1,23 +1,24 @@
-<!-- sample rectangle -->
-<svg width="112" height="112" xmlns="http://www.w3.org/2000/svg">
-  <path id="startStoryPath" fill="none" stroke="none" stroke-width="2"
-    d="M 56 56 m 54 0 a 54 54 0 1 1 -108 0 a 54 54 0 1 1 108 0">
-  </path>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112" >
+  <defs>
+    <path id="startStoryPath" fill="none" stroke="none" stroke-width="2"
+      d="M56,56m54,0a54,54 0 1,1 -108,0a54,54 0 1,1 108,0">
+    </path>
+  </defs>
   <text transform="rotate(0 56 56)">
     <textPath href="#startStoryPath" startOffset="50%" text-anchor="middle">
       <tspan dy="0.75em">
-        <tspan>&nbsp;</tspan>
+        <tspan>&#160;</tspan>
         <tspan>Start the story</tspan>
-        <tspan>&nbsp;</tspan>
+        <tspan>&#160;</tspan>
       </tspan>
     </textPath>
   </text>
   <text transform="rotate(180 56 56)">
     <textPath href="#startStoryPath" startOffset="50%" text-anchor="middle">
       <tspan dy="0.75em">
-        <tspan>&nbsp;</tspan>
+        <tspan>&#160;</tspan>
         <tspan>Start the story</tspan>
-        <tspan>&nbsp;</tspan>
+        <tspan>&#160;</tspan>
       </tspan>
     </textPath>
   </text>

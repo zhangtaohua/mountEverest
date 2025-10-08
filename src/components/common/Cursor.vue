@@ -112,10 +112,10 @@
     document.removeEventListener("click", mouseClickHd);
   };
 
-  document.addEventListener("mouseenter", mouseenterHd);
-  document.addEventListener("mouseleave", mouseleaveHd);
-  document.addEventListener("mousemove", mouseHoverHd);
-  document.addEventListener("click", mouseClickHd);
+  document.body.addEventListener("mouseenter", mouseenterHd);
+  document.body.addEventListener("mouseleave", mouseleaveHd);
+  document.body.addEventListener("mousemove", mouseHoverHd);
+  document.body.addEventListener("click", mouseClickHd);
 </script>
 
 <style scoped>
@@ -123,7 +123,7 @@
     position: fixed;
     width: 2rem;
     height: 2rem;
-    z-index: 9999;
+    z-index: 99999;
   }
 
   .cursor_img {
